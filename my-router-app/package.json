@@ -1,0 +1,45 @@
+{
+  "name": "my-router-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "vite --port=3001",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:all": "concurrently \"npm run dev:server\" \"npm run dev\"",
+    "build": "vite build",
+    "serve": "vite preview",
+    "start": "vite",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "db:push": "drizzle-kit push"
+  },
+  "devDependencies": {
+    "@tanstack/router-plugin": "^1.117.2",
+    "@types/pg": "^8.16.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.2",
+    "concurrently": "^9.2.1",
+    "drizzle-kit": "^0.31.8",
+    "tsx": "^4.21.0",
+    "vite": "^6.0.3"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.19.7",
+    "@tanstack/react-form": "^1.27.3",
+    "@tanstack/react-query": "^5.90.12",
+    "@tanstack/react-query-devtools": "^5.91.1",
+    "@tanstack/react-router": "^1.117.1",
+    "@tanstack/react-store": "^0.8.0",
+    "@tanstack/router-devtools": "^1.117.1",
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "hono": "^4.10.8",
+    "pg": "^8.16.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
